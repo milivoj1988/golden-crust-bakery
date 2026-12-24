@@ -1,8 +1,3 @@
-
-
-## Hire me
-
-Manual QA testing of websites and Android apps on real devices, with clear bug reports: [Fiverr profile](https://www.fiverr.com/milivojjovanovi)
 # Golden Crust Bakery
 
 A responsive concept website for a neighborhood artisan bakery, built with **HTML, CSS and vanilla JavaScript**.
